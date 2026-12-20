@@ -6,6 +6,7 @@ I'm interested in building practical applications, improving existing systems, s
 
 Currently building Bobbins & Bins, a craft supply inventory management application.
 
+
 ## Technical Skills
 
 **Languages:** TypeScript, JavaScript, Java, SQL, HTML, CSS, Shell Scripting
@@ -17,6 +18,7 @@ Currently building Bobbins & Bins, a craft supply inventory management applicati
 **Tools & Platforms:** Git, GitHub, JIRA, DBeaver, Splunk, AWS Pinpoint, Storybook
 
 **Practices:** Agile, Scrum, SAFe, SDLC, REST APIs, Requirements Analysis, Data Validation, Defect Investigation
+
 
 ## Featured Projects
 
@@ -30,3 +32,13 @@ A craft supply inventory and organization application built with React, TypeScri
 - Integrated barcode lookup and a shared product catalog.
 - Designed a responsive interface for desktop and mobile use.
 - Used AI-assisted development tools to support implementation, troubleshooting, and iterative feature development.
+
+### [Random Stringz & Things](https://github.com/baezkemp/RandomStringzandThings)
+
+A custom website developed for a small creative business showcasing handmade products and craft projects.
+
+- Independently designed and developed the website using HTML and CSS.
+- Created custom page layouts and styling to reflect the business's brand and products.
+- Integrated product photography, embedded video, and social media links.
+- Organized content to showcase multiple product categories and creative work.
+
