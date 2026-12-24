@@ -1,11 +1,12 @@
-I'm a software developer and technical business analyst with experience building enterprise applications, translating business requirements into technical solutions, and troubleshooting complex system issues.
+# Software Developer | Technical Business Analyst
 
-My background includes full-stack development with Angular, React, Node.js, Spring Boot, TypeScript, Java, and SQL, along with experience in Agile delivery, systems analysis, and technical enablement.
+I'm a software developer and technical business analyst with experience building and supporting enterprise applications, translating business requirements into technical solutions, and investigating complex system issues.
 
-I'm interested in building practical applications, improving existing systems, solving technical problems, and continually expanding my development skills.
+My background combines full-stack development, systems analysis, technical project coordination, and a strong interest in teaching and technical enablement. Throughout my career, I've enjoyed helping others understand technology through training, onboarding, mentoring, and collaboration.
 
-Currently building Bobbins & Bins, a craft supply inventory management application.
+I enjoy working with established systems, solving problems, improving existing applications, and building practical solutions that make work easier for the people who use them.
 
+Currently developing **Bobbins & Bins**, a full-stack craft supply inventory application.
 
 ## Technical Skills
 
@@ -13,32 +14,34 @@ Currently building Bobbins & Bins, a craft supply inventory management applicati
 
 **Frameworks & Libraries:** Angular, React, Node.js, Spring Boot, Bootstrap, JUnit
 
-**Databases:** MariaDB, MySQL, Oracle SQL, Microsoft SQL Server
+**Databases:** MariaDB, MySQL, Oracle SQL, Microsoft SQL Server, PostgreSQL
 
-**Tools & Platforms:** Git, GitHub, JIRA, DBeaver, Splunk, AWS Pinpoint, Storybook
+**Tools & Platforms:** Git, GitHub, JIRA, DBeaver, Splunk, AWS Pinpoint, Storybook, Supabase
 
-**Practices:** Agile, Scrum, SAFe, SDLC, REST APIs, Requirements Analysis, Data Validation, Defect Investigation
-
+**Practices:** Agile, Scrum, SAFe, SDLC, REST APIs, Requirements Analysis, Data Validation, Defect Investigation, Production Troubleshooting
 
 ## Featured Projects
 
 ### [Bobbins & Bins](https://github.com/baezkemp/bobbins-and-bins)
 
-A craft supply inventory and organization application built with React, TypeScript, and Supabase.
+A full-stack craft supply inventory application built with React, TypeScript, and Supabase.
 
-- Developed a full-stack application for managing craft supply inventory.
-- Implemented user authentication and account management.
-- Built inventory management features, including product details, quantities, and dye lot tracking.
-- Integrated barcode lookup and a shared product catalog.
-- Designed a responsive interface for desktop and mobile use.
-- Used AI-assisted development tools to support implementation, troubleshooting, and iterative feature development.
+- Independently designed and developed an application for managing multiple types of craft supplies.
+- Implemented user authentication, account management, and inventory workflows.
+- Designed relational database structures and implemented SQL migrations and row-level security.
+- Integrated barcode scanning, a shared product catalog, and external product lookup.
+- Built responsive interfaces for desktop and mobile use.
+- Used AI-assisted development tools to support implementation and troubleshooting, reviewing and validating changes throughout development.
 
 ### [Random Stringz & Things](https://github.com/baezkemp/RandomStringzandThings)
 
-A custom website developed for a small creative business showcasing handmade products and craft projects.
+A custom website independently developed for a small creative business showcasing handmade products and craft projects.
 
-- Independently designed and developed the website using HTML and CSS.
-- Created custom page layouts and styling to reflect the business's brand and products.
+- Designed and developed the website using HTML and CSS.
+- Created custom page layouts and styling to reflect the business's brand.
 - Integrated product photography, embedded video, and social media links.
 - Organized content to showcase multiple product categories and creative work.
 
+## Connect
+
+[LinkedIn](http://www.linkedin.com/in/liza-baez-kemp/) | [GitHub](https://github.com/baezkemp)
